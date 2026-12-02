@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1e3a8a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        section {
+            padding: 35px;
+            margin: 20px auto;
+            background: white;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 25px;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        button {
+            background: #1e3a8a;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Personal Portfolio</h1>
+    <p>Welcome to my Portfolio Website</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Home</h2>
+    <h3>Hello! I'm Meghana</h3>
+    <p>Welcome to my personal portfolio website.</p>
+    <br>
+    <button onclick="showMessage()">Click Here</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am an MCA student interested in web development
+    and emerging technologies. I enjoy learning new skills
+    and developing creative projects.</p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>MCA - Vidyavardhaka College of Engineering</li>
+        <li>BCA - Seshadripuram First Grade College</li>
+        <li>SSLC - National Convent English Medium School</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>HTML and CSS</li>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>PHP and MySQL</li>
+        <li>Database Management System</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <ul>
+        <li>College Prediction System</li>
+        <li>Music Explorer Website</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: meghana@example.com</p>
+    <p>Location: Bangalore, India</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 My Personal Portfolio</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Thank you for visiting my portfolio!");
+    }
+</script>
+</body>
+</html>
